@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Convertidor Binario / Hexadecimal</title>
+<link rel = "stylesheet" href= "style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+        <rect x="2" y="2" width="20" height="20" rx="4" fill="white" fill-opacity="0.06"/>
+        <path d="M7 12h10M7 7h4M7 17h10" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Convertidor (Binario y Hex)</h1>
+      <p class="lead">Introduce tu texto o numerop.</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <form onsubmit="return false;">
+      <input id="inputValue" type="text" placeholder="Escribe número o palabra..." />
+      <button id="convertBtn" class="btn" type="button">Convertir</button>
+      <button id="clearBtn" class="btn secondary" type="button">Limpiar</button>
+    </form>
+
+    <div class="results">
+      <div class="panel">
+        <h3>Binario</h3>
+        <div id="binaryOutput" class="output">—</div>
+      </div>
+
+      <div class="panel">
+        <h3>Hexadecimal</h3>
+        <div id="hexOutput" class="output">—</div>
+      </div>
+    </div>
+
+    <footer class="note">&copy;Derechos hacia mi persona, osea I, osea Me, Yo</footer>
+  </section>
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script src = "main.js"></script>
+</body>
+</html>
